@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "leveldb",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "4ee78d7ea98330f7d7599c42576ca99e3c6ff9c5",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/leveldb.git@4ee78d7ea98330f7d7599c42576ca99e3c6ff9c5",
+        "Description": "第三方软件leveldb，Google开发的快速键值存储库"
+    }
+]
